@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/sammedsbetadur/Desktop/oscillon/oscillon-markout 2>&1 *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -m pytest tests/test_markout.py -q)",
+      "Bash(curl -s -X POST https://eth.llamarpc.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640\",\"data\":\"0x0dfe1681\"},\"latest\"]}')",
+      "Bash(curl -s -X POST https://eth.llamarpc.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640\",\"data\":\"0xd21220a7\"},\"latest\"]}')",
+      "Bash(curl -s -X POST https://eth.llamarpc.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640\",\"data\":\"0xddca3f43\"},\"latest\"]}')",
+      "Bash(date -v-2d +%Y-%m-%d)",
+      "Bash(curl -sI \"https://data.binance.vision/data/spot/daily/klines/ETHUSDC/1s/ETHUSDC-1s-$\\(date -v-2d +%Y-%m-%d\\).zip\")",
+      "Bash(curl -s -X POST https://ethereum-rpc.publicnode.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x3416cf6c708da44db2624d63ea0aaef7113527c6\",\"data\":\"0x0dfe1681\"},\"latest\"]}')",
+      "Bash(curl -s -X POST https://ethereum-rpc.publicnode.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x3416cf6c708da44db2624d63ea0aaef7113527c6\",\"data\":\"0xd21220a7\"},\"latest\"]}')",
+      "Bash(curl -s -X POST https://ethereum-rpc.publicnode.com -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x3416cf6c708da44db2624d63ea0aaef7113527c6\",\"data\":\"0xddca3f43\"},\"latest\"]}')",
+      "Bash(mkdir -p /Users/sammedsbetadur/Desktop/oscillon/oscillon-markout/research/markout-backtest)",
+      "Bash(python3 -c \"import numpy, pandas; print\\('numpy', numpy.__version__, 'pandas', pandas.__version__\\)\")",
+      "Bash(python3 synth.py)",
+      "Bash(python3 backtest.py --swaps swaps.csv --ref ref.csv --fee 0.0005)",
+      "Bash(python3 fetch_eth_logs.py --pool 0x3416cf6c708da44db2624d63ea0aaef7113527c6 --days 30 --chunk-blocks 5000 --out dune.csv)",
+      "Bash(python3 prepare_pool.py --dune dune.csv --klines klines/ --base 0 --dec0 6 --dec1 6)",
+      "Bash(python3 backtest.py --swaps swaps.csv --ref ref.csv --fee 0.0001 --policies depeg,markout --keeper-lag 12 --sweep 0.5,2,5 --out results_usdc_usdt_1month.json)"
+    ],
+    "additionalDirectories": [
+      "/Users/sammedsbetadur/Desktop/oscillon",
+      "/Users/sammedsbetadur/Desktop/oscillon/oscillon-markout/src",
+      "/Users/sammedsbetadur/Desktop/oscillon/oscillon-markout/tests",
+      "/Users/sammedsbetadur/Desktop/oscillon/oscillon-markout/scripts",
+      "/Users/sammedsbetadur/Desktop/oscillon/oscillon-markout/research/markout-backtest"
+    ]
+  }
+}
